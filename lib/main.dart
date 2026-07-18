@@ -38,7 +38,6 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
 class ProfileSection extends StatelessWidget {
   final IconData icon;
   final String text;
